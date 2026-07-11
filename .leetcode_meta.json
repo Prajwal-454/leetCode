@@ -718,5 +718,23 @@
     "title": "Minimum Operations to Equalize Array",
     "timestamp": 1782712375,
     "language": "python3"
+  },
+  "merge-k-sorted-lists": {
+    "question_id": "23",
+    "title": "Merge k Sorted Lists",
+    "timestamp": 1783767645,
+    "language": "python3"
+  },
+  "valid-number": {
+    "question_id": "65",
+    "title": "Valid Number",
+    "timestamp": 1783768996,
+    "language": "python3"
+  },
+  "merge-sorted-array": {
+    "question_id": "88",
+    "title": "Merge Sorted Array",
+    "timestamp": 1783769061,
+    "language": "python3"
   }
 }
