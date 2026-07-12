@@ -22,6 +22,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0069,Sqrt(x),Easy,Python 3,Math; Binary Search,https://leetcode.com/problems/sqrtx/,2026-06-11
 0070,Climbing Stairs,Easy,Python 3,Math; Dynamic Programming; Memoization,https://leetcode.com/problems/climbing-stairs/,2025-10-17
 0075,Sort Colors,Medium,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/sort-colors/,2025-07-09
+0079,Word Search,Medium,Python 3,Array; String; Backtracking; Depth-First Search; Matrix,https://leetcode.com/problems/word-search/,2026-07-12
 0083,Remove Duplicates from Sorted List,Easy,Python 3,Linked List,https://leetcode.com/problems/remove-duplicates-from-sorted-list/,2026-06-15
 0084,Largest Rectangle in Histogram,Hard,Python 3,Array; Stack; Monotonic Stack,https://leetcode.com/problems/largest-rectangle-in-histogram/,2026-06-23
 0088,Merge Sorted Array,Easy,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/merge-sorted-array/,2026-07-11
