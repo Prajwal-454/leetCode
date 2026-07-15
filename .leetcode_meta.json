@@ -748,5 +748,17 @@
     "title": "Word Search",
     "timestamp": 1783837442,
     "language": "python3"
+  },
+  "find-if-path-exists-in-graph": {
+    "question_id": "1971",
+    "title": "Find if Path Exists in Graph",
+    "timestamp": 1784094246,
+    "language": "python3"
+  },
+  "find-the-degree-of-each-vertex": {
+    "question_id": "3898",
+    "title": "Find the Degree of Each Vertex",
+    "timestamp": 1784095406,
+    "language": "python3"
   }
 }

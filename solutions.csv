@@ -107,6 +107,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 1672,Richest Customer Wealth,Easy,Python 3,Array; Matrix,https://leetcode.com/problems/richest-customer-wealth/,2025-09-17
 1748,Sum of Unique Elements,Easy,Python 3,Array; Hash Table; Counting,https://leetcode.com/problems/sum-of-unique-elements/,2026-06-10
 1796,Second Largest Digit in a String,Easy,Python 3,Hash Table; String,https://leetcode.com/problems/second-largest-digit-in-a-string/,2025-07-09
+1971,Find if Path Exists in Graph,Easy,Python 3,Depth-First Search; Breadth-First Search; Union-Find; Graph Theory,https://leetcode.com/problems/find-if-path-exists-in-graph/,2026-07-15
 2000,Reverse Prefix of Word,Easy,Python 3,Two Pointers; String; Stack,https://leetcode.com/problems/reverse-prefix-of-word/,2026-06-17
 2011,Final Value of Variable After Performing Operations,Easy,Python 3,Array; String; Simulation,https://leetcode.com/problems/final-value-of-variable-after-performing-operations/,2026-06-16
 2022,Convert 1D Array Into 2D Array,Easy,Python 3,Array; Matrix; Simulation,https://leetcode.com/problems/convert-1d-array-into-2d-array/,2025-09-17
@@ -124,3 +125,4 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 2798,Number of Employees Who Met the Target,Easy,Python 3,Array,https://leetcode.com/problems/number-of-employees-who-met-the-target/,2025-07-15
 3190,Find Minimum Operations to Make All Elements Divisible by Three,Easy,Python 3,Array; Math,https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/,2026-06-16
 3674,Minimum Operations to Equalize Array,Easy,Python 3,Array; Bit Manipulation; Brainteaser,https://leetcode.com/problems/minimum-operations-to-equalize-array/,2026-06-29
+3898,Find the Degree of Each Vertex,Easy,Python 3,Array; Graph Theory; Matrix,https://leetcode.com/problems/find-the-degree-of-each-vertex/,2026-07-15
