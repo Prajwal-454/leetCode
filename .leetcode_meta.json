@@ -760,5 +760,17 @@
     "title": "Find the Degree of Each Vertex",
     "timestamp": 1784095406,
     "language": "python3"
+  },
+  "rotate-image": {
+    "question_id": "48",
+    "title": "Rotate Image",
+    "timestamp": 1784131712,
+    "language": "python3"
+  },
+  "sum-of-gcd-of-formed-pairs": {
+    "question_id": "3867",
+    "title": "Sum of GCD of Formed Pairs",
+    "timestamp": 1784210705,
+    "language": "python3"
   }
 }
