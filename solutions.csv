@@ -7,25 +7,27 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0012,Integer to Roman,Medium,Python 3,Hash Table; Math; String,https://leetcode.com/problems/integer-to-roman/,2026-07-10
 0013,Roman to Integer,Easy,Python 3,Hash Table; Math; String,https://leetcode.com/problems/roman-to-integer/,2026-01-07
 0015,3Sum,Medium,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/3sum/,2026-07-10
-0020,Valid Parentheses,Easy,Python 3,String; Stack,https://leetcode.com/problems/valid-parentheses/,2026-06-23
+0018,4Sum,Medium,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/4sum/,2026-08-06
+0020,Valid Parentheses,Easy,Python 3,String; Stack; Bracket Sequences,https://leetcode.com/problems/valid-parentheses/,2026-06-23
 0021,Merge Two Sorted Lists,Easy,Python 3,Linked List; Recursion,https://leetcode.com/problems/merge-two-sorted-lists/,2026-06-15
-0023,Merge k Sorted Lists,Hard,Python 3,Linked List; Divide and Conquer; Heap (Priority Queue); Merge Sort,https://leetcode.com/problems/merge-k-sorted-lists/,2026-07-11
+0023,Merge k Sorted Lists,Hard,Python 3,Linked List; Divide and Conquer; Heap (Priority Queue); Merge Sort; Tournament Sort,https://leetcode.com/problems/merge-k-sorted-lists/,2026-07-11
 0026,Remove Duplicates from Sorted Array,Easy,Python 3,Array; Two Pointers,https://leetcode.com/problems/remove-duplicates-from-sorted-array/,2025-06-24
 0029,Divide Two Integers,Medium,Python 3,Math; Bit Manipulation,https://leetcode.com/problems/divide-two-integers/,2026-07-11
-0032,Longest Valid Parentheses,Hard,Python 3,String; Dynamic Programming; Stack,https://leetcode.com/problems/longest-valid-parentheses/,2026-06-23
+0032,Longest Valid Parentheses,Hard,Python 3,String; Dynamic Programming; Stack; Bracket Sequences,https://leetcode.com/problems/longest-valid-parentheses/,2026-06-23
 0034,Find First and Last Position of Element in Sorted Array,Medium,Python 3,Array; Binary Search,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/,2025-08-25
 0035,Search Insert Position,Easy,Python 3,Array; Binary Search,https://leetcode.com/problems/search-insert-position/,2025-08-25
 0048,Rotate Image,Medium,Python 3,Array; Math; Matrix,https://leetcode.com/problems/rotate-image/,2026-07-15
 0050,"Pow(x, n)",Medium,Python 3,Math; Recursion,https://leetcode.com/problems/powx-n/,2025-07-09
 0058,Length of Last Word,Easy,Python 3,String,https://leetcode.com/problems/length-of-last-word/,2026-06-23
 0061,Rotate List,Medium,Python 3,Linked List; Two Pointers,https://leetcode.com/problems/rotate-list/,2026-06-15
+0062,Unique Paths,Medium,Python 3,Math; Dynamic Programming; Combinatorics,https://leetcode.com/problems/unique-paths/,2026-08-03
 0065,Valid Number,Hard,Python 3,String,https://leetcode.com/problems/valid-number/,2026-07-11
-0069,Sqrt(x),Easy,Python 3,Math; Binary Search,https://leetcode.com/problems/sqrtx/,2026-06-11
+0069,Sqrt(x),Easy,Python 3,Math; Binary Search; Newton's Method,https://leetcode.com/problems/sqrtx/,2026-06-11
 0070,Climbing Stairs,Easy,Python 3,Math; Dynamic Programming; Memoization,https://leetcode.com/problems/climbing-stairs/,2025-10-17
-0075,Sort Colors,Medium,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/sort-colors/,2025-07-09
+0075,Sort Colors,Medium,Python 3,Array; Two Pointers; Sorting; Quicksort; Bubble Sort,https://leetcode.com/problems/sort-colors/,2025-07-09
 0079,Word Search,Medium,Python 3,Array; String; Backtracking; Depth-First Search; Matrix,https://leetcode.com/problems/word-search/,2026-07-12
 0083,Remove Duplicates from Sorted List,Easy,Python 3,Linked List,https://leetcode.com/problems/remove-duplicates-from-sorted-list/,2026-06-15
-0084,Largest Rectangle in Histogram,Hard,Python 3,Array; Stack; Monotonic Stack,https://leetcode.com/problems/largest-rectangle-in-histogram/,2026-06-23
+0084,Largest Rectangle in Histogram,Hard,Python 3,Array; Stack; Monotonic Stack; Range Minimum/Maximum Query,https://leetcode.com/problems/largest-rectangle-in-histogram/,2026-06-23
 0088,Merge Sorted Array,Easy,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/merge-sorted-array/,2026-07-11
 0094,Binary Tree Inorder Traversal,Easy,Python 3,Stack; Tree; Depth-First Search; Binary Tree,https://leetcode.com/problems/binary-tree-inorder-traversal/,2025-07-09
 0100,Same Tree,Easy,Python 3,Tree; Depth-First Search; Breadth-First Search; Binary Tree,https://leetcode.com/problems/same-tree/,2026-07-01
@@ -35,31 +37,34 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0110,Balanced Binary Tree,Easy,Python 3,Tree; Depth-First Search; Binary Tree,https://leetcode.com/problems/balanced-binary-tree/,2025-07-10
 0121,Best Time to Buy and Sell Stock,Easy,Python 3,Array; Dynamic Programming,https://leetcode.com/problems/best-time-to-buy-and-sell-stock/,2025-07-09
 0136,Single Number,Easy,Python 3,Array; Bit Manipulation,https://leetcode.com/problems/single-number/,2025-07-09
-0141,Linked List Cycle,Easy,Python 3,Hash Table; Linked List; Two Pointers,https://leetcode.com/problems/linked-list-cycle/,2025-07-09
+0141,Linked List Cycle,Easy,Python 3,Hash Table; Linked List; Two Pointers; Floyd's Cycle Finding Algorithm,https://leetcode.com/problems/linked-list-cycle/,2025-07-09
 0144,Binary Tree Preorder Traversal,Easy,Python 3,Stack; Tree; Depth-First Search; Binary Tree,https://leetcode.com/problems/binary-tree-preorder-traversal/,2025-07-09
 0145,Binary Tree Postorder Traversal,Easy,Python 3,Stack; Tree; Depth-First Search; Binary Tree,https://leetcode.com/problems/binary-tree-postorder-traversal/,2025-07-09
 0146,LRU Cache,Medium,Python 3,Hash Table; Linked List; Design; Doubly-Linked List,https://leetcode.com/problems/lru-cache/,2026-06-18
 0155,Min Stack,Medium,Python 3,Stack; Design,https://leetcode.com/problems/min-stack/,2026-06-18
 0160,Intersection of Two Linked Lists,Easy,Python 3,Hash Table; Linked List; Two Pointers,https://leetcode.com/problems/intersection-of-two-linked-lists/,2026-06-12
-0169,Majority Element,Easy,Python 3,Array; Hash Table; Divide and Conquer; Sorting; Counting,https://leetcode.com/problems/majority-element/,2025-07-09
+0169,Majority Element,Easy,Python 3,Array; Hash Table; Divide and Conquer; Sorting; Counting; Boyer–Moore Majority Vote Algorithm,https://leetcode.com/problems/majority-element/,2025-07-09
 0171,Excel Sheet Column Number,Easy,Python 3,Math; String,https://leetcode.com/problems/excel-sheet-column-number/,2025-07-11
 0189,Rotate Array,Medium,Python 3,Array; Math; Two Pointers,https://leetcode.com/problems/rotate-array/,2025-07-09
 0191,Number of 1 Bits,Easy,Python,Divide and Conquer; Bit Manipulation,https://leetcode.com/problems/number-of-1-bits/,2025-08-04
+0198,House Robber,Medium,Python 3,Array; Dynamic Programming,https://leetcode.com/problems/house-robber/,2026-08-03
 0203,Remove Linked List Elements,Easy,Python 3,Linked List; Recursion,https://leetcode.com/problems/remove-linked-list-elements/,2026-06-12
 0206,Reverse Linked List,Easy,Python 3,Linked List; Recursion,https://leetcode.com/problems/reverse-linked-list/,2025-07-09
+0207,Course Schedule,Medium,Python 3,Depth-First Search; Breadth-First Search; Graph Theory; Topological Sort; Directed Acyclic Graph,https://leetcode.com/problems/course-schedule/,2026-07-22
 0209,Minimum Size Subarray Sum,Medium,Python 3,Array; Binary Search; Sliding Window; Prefix Sum,https://leetcode.com/problems/minimum-size-subarray-sum/,2025-07-09
+0210,Course Schedule II,Medium,Python 3,Depth-First Search; Breadth-First Search; Graph Theory; Topological Sort,https://leetcode.com/problems/course-schedule-ii/,2026-07-22
 0215,Kth Largest Element in an Array,Medium,Python 3,Array; Divide and Conquer; Sorting; Heap (Priority Queue); Quickselect,https://leetcode.com/problems/kth-largest-element-in-an-array/,2026-07-06
 0225,Implement Stack using Queues,Easy,Python 3,Stack; Design; Queue,https://leetcode.com/problems/implement-stack-using-queues/,2026-06-17
 0226,Invert Binary Tree,Easy,Python 3,Tree; Depth-First Search; Breadth-First Search; Binary Tree,https://leetcode.com/problems/invert-binary-tree/,2026-07-01
-0229,Majority Element II,Medium,Python 3,Array; Hash Table; Sorting; Counting,https://leetcode.com/problems/majority-element-ii/,2026-06-04
+0229,Majority Element II,Medium,Python 3,Array; Hash Table; Sorting; Counting; Boyer–Moore Majority Vote Algorithm,https://leetcode.com/problems/majority-element-ii/,2026-06-04
 0231,Power of Two,Easy,Python 3,Math; Bit Manipulation; Recursion,https://leetcode.com/problems/power-of-two/,2026-06-05
 0232,Implement Queue using Stacks,Easy,Python 3,Stack; Design; Queue,https://leetcode.com/problems/implement-queue-using-stacks/,2026-06-22
 0234,Palindrome Linked List,Easy,Python 3,Linked List; Two Pointers; Stack; Recursion,https://leetcode.com/problems/palindrome-linked-list/,2025-07-09
 0237,Delete Node in a Linked List,Medium,Python 3,Linked List,https://leetcode.com/problems/delete-node-in-a-linked-list/,2026-06-12
 0268,Missing Number,Easy,Python 3,Array; Hash Table; Math; Binary Search; Bit Manipulation; Sorting,https://leetcode.com/problems/missing-number/,2025-07-09
 0283,Move Zeroes,Easy,Python 3,Array; Two Pointers,https://leetcode.com/problems/move-zeroes/,2025-06-24
-0292,Nim Game,Easy,Python 3,Math; Brainteaser; Game Theory,https://leetcode.com/problems/nim-game/,2026-06-29
-0300,Longest Increasing Subsequence,Medium,Python 3,Array; Binary Search; Dynamic Programming,https://leetcode.com/problems/longest-increasing-subsequence/,2025-10-31
+0292,Nim Game,Easy,Python 3,Math; Brainteaser; Minimax; Game Theory; Nim Game; Impartial Game,https://leetcode.com/problems/nim-game/,2026-06-29
+0300,Longest Increasing Subsequence,Medium,Python 3,Array; Binary Search; Dynamic Programming; Longest Increasing Subsequence,https://leetcode.com/problems/longest-increasing-subsequence/,2025-10-31
 0319,Bulb Switcher,Medium,Python 3,Math; Brainteaser,https://leetcode.com/problems/bulb-switcher/,2026-06-29
 0328,Odd Even Linked List,Medium,Python 3,Linked List,https://leetcode.com/problems/odd-even-linked-list/,2026-06-23
 0338,Counting Bits,Easy,Python 3,Dynamic Programming; Bit Manipulation,https://leetcode.com/problems/counting-bits/,2025-10-17
@@ -68,7 +73,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0402,Remove K Digits,Medium,Python 3,String; Stack; Greedy; Monotonic Stack,https://leetcode.com/problems/remove-k-digits/,2025-07-09
 0434,Number of Segments in a String,Easy,Python,String,https://leetcode.com/problems/number-of-segments-in-a-string/,2025-08-04
 0448,Find All Numbers Disappeared in an Array,Easy,Python,Array; Hash Table,https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/,2025-08-04
-0543,Diameter of Binary Tree,Easy,Python 3,Tree; Depth-First Search; Binary Tree,https://leetcode.com/problems/diameter-of-binary-tree/,2026-07-01
+0543,Diameter of Binary Tree,Easy,Python 3,Tree; Depth-First Search; Binary Tree; DP on Trees,https://leetcode.com/problems/diameter-of-binary-tree/,2026-07-01
 0622,Design Circular Queue,Medium,Python 3,Array; Linked List; Design; Queue,https://leetcode.com/problems/design-circular-queue/,2026-06-23
 0637,Average of Levels in Binary Tree,Easy,Python 3,Tree; Depth-First Search; Breadth-First Search; Binary Tree,https://leetcode.com/problems/average-of-levels-in-binary-tree/,2026-07-01
 0641,Design Circular Deque,Medium,Python 3,Array; Linked List; Design; Queue,https://leetcode.com/problems/design-circular-deque/,2026-06-23
@@ -81,6 +86,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0705,Design HashSet,Easy,Python 3,Array; Hash Table; Linked List; Design; Hash Function,https://leetcode.com/problems/design-hashset/,2026-06-15
 0709,To Lower Case,Easy,Python 3,String,https://leetcode.com/problems/to-lower-case/,2025-07-11
 0724,Find Pivot Index,Easy,Python 3,Array; Prefix Sum,https://leetcode.com/problems/find-pivot-index/,2026-06-04
+0746,Min Cost Climbing Stairs,Easy,Python 3,Array; Dynamic Programming,https://leetcode.com/problems/min-cost-climbing-stairs/,2026-08-03
 0766,Toeplitz Matrix,Easy,Python 3,Array; Matrix,https://leetcode.com/problems/toeplitz-matrix/,2025-09-15
 0832,Flipping an Image,Easy,Python 3,Array; Two Pointers; Bit Manipulation; Matrix; Simulation,https://leetcode.com/problems/flipping-an-image/,2026-06-24
 0844,Backspace String Compare,Easy,Python 3,Two Pointers; String; Stack; Simulation,https://leetcode.com/problems/backspace-string-compare/,2026-06-24
@@ -89,14 +95,16 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0917,Reverse Only Letters,Easy,Python 3,Two Pointers; String,https://leetcode.com/problems/reverse-only-letters/,2026-06-24
 0933,Number of Recent Calls,Easy,Python 3,Design; Queue; Data Stream,https://leetcode.com/problems/number-of-recent-calls/,2026-06-23
 0938,Range Sum of BST,Easy,Python 3,Tree; Depth-First Search; Binary Search Tree; Binary Tree,https://leetcode.com/problems/range-sum-of-bst/,2025-07-10
-0961,N-Repeated Element in Size 2N Array,Easy,Python 3,Array; Hash Table,https://leetcode.com/problems/n-repeated-element-in-size-2n-array/,2026-06-10
-0973,K Closest Points to Origin,Medium,Python 3,Array; Math; Divide and Conquer; Geometry; Sorting; Heap (Priority Queue); Quickselect,https://leetcode.com/problems/k-closest-points-to-origin/,2026-07-06
+0961,N-Repeated Element in Size 2N Array,Easy,Python 3,Array; Hash Table; Pigeonhole Principle,https://leetcode.com/problems/n-repeated-element-in-size-2n-array/,2026-06-10
+0973,K Closest Points to Origin,Medium,Python 3,Array; Math; Divide and Conquer; Geometry; Sorting; Heap (Priority Queue); Quickselect; K-D Tree,https://leetcode.com/problems/k-closest-points-to-origin/,2026-07-06
 0977,Squares of a Sorted Array,Easy,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/squares-of-a-sorted-array/,2026-06-24
-1025,Divisor Game,Easy,Python 3,Math; Dynamic Programming; Brainteaser; Game Theory,https://leetcode.com/problems/divisor-game/,2025-06-27
+1025,Divisor Game,Easy,Python 3,Math; Dynamic Programming; Brainteaser; Game Theory; Impartial Game,https://leetcode.com/problems/divisor-game/,2025-06-27
+1029,Two City Scheduling,Medium,Python 3,Array; Greedy; Sorting; Hungarian Algorithm; Successive Shortest Path Algorithm,https://leetcode.com/problems/two-city-scheduling/,2026-08-06
 1046,Last Stone Weight,Easy,Python 3,Array; Heap (Priority Queue),https://leetcode.com/problems/last-stone-weight/,2026-07-06
 1047,Remove All Adjacent Duplicates In String,Easy,Python 3,String; Stack,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/,2026-06-17
 1089,Duplicate Zeros,Easy,Python 3,Array; Two Pointers,https://leetcode.com/problems/duplicate-zeros/,2026-06-24
 1227,Airplane Seat Assignment Probability,Medium,Python 3,Math; Dynamic Programming; Brainteaser; Probability and Statistics,https://leetcode.com/problems/airplane-seat-assignment-probability/,2026-06-29
+1252,Cells with Odd Values in a Matrix,Easy,Python 3,Array; Math; Simulation,https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/,2026-08-03
 1281,Subtract the Product and Sum of Digits of an Integer,Easy,Python 3,Math,https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/,2025-07-11
 1290,Convert Binary Number in a Linked List to Integer,Easy,Python 3,Linked List; Math,https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/,2026-06-12
 1365,How Many Numbers Are Smaller Than the Current Number,Easy,Python 3,Array; Hash Table; Sorting; Counting Sort,https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/,2026-06-10
@@ -104,7 +112,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 1480,Running Sum of 1d Array,Easy,Python 3,Array; Prefix Sum,https://leetcode.com/problems/running-sum-of-1d-array/,2026-06-04
 1550,Three Consecutive Odds,Easy,Python 3,Array,https://leetcode.com/problems/three-consecutive-odds/,2025-07-11
 1572,Matrix Diagonal Sum,Easy,Python 3,Array; Matrix,https://leetcode.com/problems/matrix-diagonal-sum/,2025-09-15
-1614,Maximum Nesting Depth of the Parentheses,Easy,Python 3,String; Stack,https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/,2026-06-17
+1614,Maximum Nesting Depth of the Parentheses,Easy,Python 3,String; Stack; Bracket Sequences,https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/,2026-06-17
 1672,Richest Customer Wealth,Easy,Python 3,Array; Matrix,https://leetcode.com/problems/richest-customer-wealth/,2025-09-17
 1748,Sum of Unique Elements,Easy,Python 3,Array; Hash Table; Counting,https://leetcode.com/problems/sum-of-unique-elements/,2026-06-10
 1796,Second Largest Digit in a String,Easy,Python 3,Hash Table; String,https://leetcode.com/problems/second-largest-digit-in-a-string/,2025-07-09

@@ -772,5 +772,53 @@
     "title": "Sum of GCD of Formed Pairs",
     "timestamp": 1784210705,
     "language": "python3"
+  },
+  "4sum": {
+    "question_id": "18",
+    "title": "4Sum",
+    "timestamp": 1786003233,
+    "language": "python3"
+  },
+  "unique-paths": {
+    "question_id": "62",
+    "title": "Unique Paths",
+    "timestamp": 1785746660,
+    "language": "python3"
+  },
+  "house-robber": {
+    "question_id": "198",
+    "title": "House Robber",
+    "timestamp": 1785745299,
+    "language": "python3"
+  },
+  "course-schedule": {
+    "question_id": "207",
+    "title": "Course Schedule",
+    "timestamp": 1784710357,
+    "language": "python3"
+  },
+  "course-schedule-ii": {
+    "question_id": "210",
+    "title": "Course Schedule II",
+    "timestamp": 1784711212,
+    "language": "python3"
+  },
+  "min-cost-climbing-stairs": {
+    "question_id": "746",
+    "title": "Min Cost Climbing Stairs",
+    "timestamp": 1785744207,
+    "language": "python3"
+  },
+  "two-city-scheduling": {
+    "question_id": "1029",
+    "title": "Two City Scheduling",
+    "timestamp": 1786004183,
+    "language": "python3"
+  },
+  "cells-with-odd-values-in-a-matrix": {
+    "question_id": "1252",
+    "title": "Cells with Odd Values in a Matrix",
+    "timestamp": 1785749256,
+    "language": "python3"
   }
 }

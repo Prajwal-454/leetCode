@@ -2,9 +2,9 @@
 
 <div align="center">
 
-![Total](https://img.shields.io/badge/Total_Solved-129-blue?style=for-the-badge)
-![Easy](https://img.shields.io/badge/Easy-92-00b8a3?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-33-ffc01e?style=for-the-badge)
+![Total](https://img.shields.io/badge/Total_Solved-137-blue?style=for-the-badge)
+![Easy](https://img.shields.io/badge/Easy-94-00b8a3?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-39-ffc01e?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-4-ff375f?style=for-the-badge)
 
 </div>
@@ -13,12 +13,12 @@
 
 | Metric | Count |
 |--------|-------|
-| **Total Solved** | 129 |
-| **Easy** | 92 |
-| **Medium** | 33 |
+| **Total Solved** | 137 |
+| **Easy** | 94 |
+| **Medium** | 39 |
 | **Hard** | 4 |
 | **Languages** | Python, Python 3 |
-| **Last Updated** | 2026-07-17 04:09 UTC |
+| **Last Updated** | 2026-08-06 08:22 UTC |
 
 ## 📁 Solutions
 
@@ -32,6 +32,7 @@
 | 0012 | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | [0012-Integer-to-Roman](./0012-Integer-to-Roman/) | Medium | Python 3 | 2026-07-10 |
 | 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | [0013-Roman-to-Integer](./0013-Roman-to-Integer/) | Easy | Python 3 | 2026-01-07 |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | [0015-3Sum](./0015-3Sum/) | Medium | Python 3 | 2026-07-10 |
+| 0018 | [4Sum](https://leetcode.com/problems/4sum/) | [0018-4Sum](./0018-4Sum/) | Medium | Python 3 | 2026-08-06 |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | [0020-Valid-Parentheses](./0020-Valid-Parentheses/) | Easy | Python 3 | 2026-06-23 |
 | 0021 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [0021-Merge-Two-Sorted-Lists](./0021-Merge-Two-Sorted-Lists/) | Easy | Python 3 | 2026-06-15 |
 | 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [0023-Merge-k-Sorted-Lists](./0023-Merge-k-Sorted-Lists/) | Hard | Python 3 | 2026-07-11 |
@@ -44,6 +45,7 @@
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | [0050-Powx-n](./0050-Powx-n/) | Medium | Python 3 | 2025-07-09 |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [0058-Length-of-Last-Word](./0058-Length-of-Last-Word/) | Easy | Python 3 | 2026-06-23 |
 | 0061 | [Rotate List](https://leetcode.com/problems/rotate-list/) | [0061-Rotate-List](./0061-Rotate-List/) | Medium | Python 3 | 2026-06-15 |
+| 0062 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | [0062-Unique-Paths](./0062-Unique-Paths/) | Medium | Python 3 | 2026-08-03 |
 | 0065 | [Valid Number](https://leetcode.com/problems/valid-number/) | [0065-Valid-Number](./0065-Valid-Number/) | Hard | Python 3 | 2026-07-11 |
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | [0069-Sqrtx](./0069-Sqrtx/) | Easy | Python 3 | 2026-06-11 |
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | [0070-Climbing-Stairs](./0070-Climbing-Stairs/) | Easy | Python 3 | 2025-10-17 |
@@ -70,9 +72,12 @@
 | 0171 | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | [0171-Excel-Sheet-Column-Number](./0171-Excel-Sheet-Column-Number/) | Easy | Python 3 | 2025-07-11 |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | [0189-Rotate-Array](./0189-Rotate-Array/) | Medium | Python 3 | 2025-07-09 |
 | 0191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | [0191-Number-of-1-Bits](./0191-Number-of-1-Bits/) | Easy | Python | 2025-08-04 |
+| 0198 | [House Robber](https://leetcode.com/problems/house-robber/) | [0198-House-Robber](./0198-House-Robber/) | Medium | Python 3 | 2026-08-03 |
 | 0203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | [0203-Remove-Linked-List-Elements](./0203-Remove-Linked-List-Elements/) | Easy | Python 3 | 2026-06-12 |
 | 0206 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | [0206-Reverse-Linked-List](./0206-Reverse-Linked-List/) | Easy | Python 3 | 2025-07-09 |
+| 0207 | [Course Schedule](https://leetcode.com/problems/course-schedule/) | [0207-Course-Schedule](./0207-Course-Schedule/) | Medium | Python 3 | 2026-07-22 |
 | 0209 | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | [0209-Minimum-Size-Subarray-Sum](./0209-Minimum-Size-Subarray-Sum/) | Medium | Python 3 | 2025-07-09 |
+| 0210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | [0210-Course-Schedule-II](./0210-Course-Schedule-II/) | Medium | Python 3 | 2026-07-22 |
 | 0215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | [0215-Kth-Largest-Element-in-an-Array](./0215-Kth-Largest-Element-in-an-Array/) | Medium | Python 3 | 2026-07-06 |
 | 0225 | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | [0225-Implement-Stack-using-Queues](./0225-Implement-Stack-using-Queues/) | Easy | Python 3 | 2026-06-17 |
 | 0226 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | [0226-Invert-Binary-Tree](./0226-Invert-Binary-Tree/) | Easy | Python 3 | 2026-07-01 |
@@ -106,6 +111,7 @@
 | 0705 | [Design HashSet](https://leetcode.com/problems/design-hashset/) | [0705-Design-HashSet](./0705-Design-HashSet/) | Easy | Python 3 | 2026-06-15 |
 | 0709 | [To Lower Case](https://leetcode.com/problems/to-lower-case/) | [0709-To-Lower-Case](./0709-To-Lower-Case/) | Easy | Python 3 | 2025-07-11 |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | [0724-Find-Pivot-Index](./0724-Find-Pivot-Index/) | Easy | Python 3 | 2026-06-04 |
+| 0746 | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/) | [0746-Min-Cost-Climbing-Stairs](./0746-Min-Cost-Climbing-Stairs/) | Easy | Python 3 | 2026-08-03 |
 | 0766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | [0766-Toeplitz-Matrix](./0766-Toeplitz-Matrix/) | Easy | Python 3 | 2025-09-15 |
 | 0832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | [0832-Flipping-an-Image](./0832-Flipping-an-Image/) | Easy | Python 3 | 2026-06-24 |
 | 0844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | [0844-Backspace-String-Compare](./0844-Backspace-String-Compare/) | Easy | Python 3 | 2026-06-24 |
@@ -118,10 +124,12 @@
 | 0973 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/) | [0973-K-Closest-Points-to-Origin](./0973-K-Closest-Points-to-Origin/) | Medium | Python 3 | 2026-07-06 |
 | 0977 | [Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | [0977-Squares-of-a-Sorted-Array](./0977-Squares-of-a-Sorted-Array/) | Easy | Python 3 | 2026-06-24 |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | [1025-Divisor-Game](./1025-Divisor-Game/) | Easy | Python 3 | 2025-06-27 |
+| 1029 | [Two City Scheduling](https://leetcode.com/problems/two-city-scheduling/) | [1029-Two-City-Scheduling](./1029-Two-City-Scheduling/) | Medium | Python 3 | 2026-08-06 |
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | [1046-Last-Stone-Weight](./1046-Last-Stone-Weight/) | Easy | Python 3 | 2026-07-06 |
 | 1047 | [Remove All Adjacent Duplicates In String](https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/) | [1047-Remove-All-Adjacent-Duplicates-In-String](./1047-Remove-All-Adjacent-Duplicates-In-String/) | Easy | Python 3 | 2026-06-17 |
 | 1089 | [Duplicate Zeros](https://leetcode.com/problems/duplicate-zeros/) | [1089-Duplicate-Zeros](./1089-Duplicate-Zeros/) | Easy | Python 3 | 2026-06-24 |
 | 1227 | [Airplane Seat Assignment Probability](https://leetcode.com/problems/airplane-seat-assignment-probability/) | [1227-Airplane-Seat-Assignment-Probability](./1227-Airplane-Seat-Assignment-Probability/) | Medium | Python 3 | 2026-06-29 |
+| 1252 | [Cells with Odd Values in a Matrix](https://leetcode.com/problems/cells-with-odd-values-in-a-matrix/) | [1252-Cells-with-Odd-Values-in-a-Matrix](./1252-Cells-with-Odd-Values-in-a-Matrix/) | Easy | Python 3 | 2026-08-03 |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | [1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer](./1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer/) | Easy | Python 3 | 2025-07-11 |
 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | [1290-Convert-Binary-Number-in-a-Linked-List-to-Integer](./1290-Convert-Binary-Number-in-a-Linked-List-to-Integer/) | Easy | Python 3 | 2026-06-12 |
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | [1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number](./1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number/) | Easy | Python 3 | 2026-06-10 |
@@ -163,4 +171,4 @@ This repository is auto-generated by **LeetCode Exporter**.
 See the [exporter README](https://github.com/) for setup instructions.
 
 ---
-*Auto-generated on 2026-07-17 04:09 UTC*
+*Auto-generated on 2026-08-06 08:22 UTC*
