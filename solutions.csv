@@ -16,6 +16,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0032,Longest Valid Parentheses,Hard,Python 3,String; Dynamic Programming; Stack; Bracket Sequences,https://leetcode.com/problems/longest-valid-parentheses/,2026-06-23
 0034,Find First and Last Position of Element in Sorted Array,Medium,Python 3,Array; Binary Search,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/,2025-08-25
 0035,Search Insert Position,Easy,Python 3,Array; Binary Search,https://leetcode.com/problems/search-insert-position/,2025-08-25
+0036,Valid Sudoku,Medium,Python 3,Array; Hash Table; Matrix,https://leetcode.com/problems/valid-sudoku/,2026-08-06
 0048,Rotate Image,Medium,Python 3,Array; Math; Matrix,https://leetcode.com/problems/rotate-image/,2026-07-15
 0050,"Pow(x, n)",Medium,Python 3,Math; Recursion,https://leetcode.com/problems/powx-n/,2025-07-09
 0058,Length of Last Word,Easy,Python 3,String,https://leetcode.com/problems/length-of-last-word/,2026-06-23
@@ -73,6 +74,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0402,Remove K Digits,Medium,Python 3,String; Stack; Greedy; Monotonic Stack,https://leetcode.com/problems/remove-k-digits/,2025-07-09
 0434,Number of Segments in a String,Easy,Python,String,https://leetcode.com/problems/number-of-segments-in-a-string/,2025-08-04
 0448,Find All Numbers Disappeared in an Array,Easy,Python,Array; Hash Table,https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/,2025-08-04
+0455,Assign Cookies,Easy,Python 3,Array; Two Pointers; Greedy; Sorting; Quicksort,https://leetcode.com/problems/assign-cookies/,2026-08-06
 0543,Diameter of Binary Tree,Easy,Python 3,Tree; Depth-First Search; Binary Tree; DP on Trees,https://leetcode.com/problems/diameter-of-binary-tree/,2026-07-01
 0622,Design Circular Queue,Medium,Python 3,Array; Linked List; Design; Queue,https://leetcode.com/problems/design-circular-queue/,2026-06-23
 0637,Average of Levels in Binary Tree,Easy,Python 3,Tree; Depth-First Search; Breadth-First Search; Binary Tree,https://leetcode.com/problems/average-of-levels-in-binary-tree/,2026-07-01

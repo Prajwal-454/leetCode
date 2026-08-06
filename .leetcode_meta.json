@@ -820,5 +820,17 @@
     "title": "Cells with Odd Values in a Matrix",
     "timestamp": 1785749256,
     "language": "python3"
+  },
+  "valid-sudoku": {
+    "question_id": "36",
+    "title": "Valid Sudoku",
+    "timestamp": 1786006364,
+    "language": "python3"
+  },
+  "assign-cookies": {
+    "question_id": "455",
+    "title": "Assign Cookies",
+    "timestamp": 1786007519,
+    "language": "python3"
   }
 }
