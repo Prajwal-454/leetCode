@@ -10,6 +10,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0018,4Sum,Medium,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/4sum/,2026-08-06
 0020,Valid Parentheses,Easy,Python 3,String; Stack; Bracket Sequences,https://leetcode.com/problems/valid-parentheses/,2026-06-23
 0021,Merge Two Sorted Lists,Easy,Python 3,Linked List; Recursion,https://leetcode.com/problems/merge-two-sorted-lists/,2026-06-15
+0022,Generate Parentheses,Medium,Python 3,String; Dynamic Programming; Backtracking; Bracket Sequences,https://leetcode.com/problems/generate-parentheses/,2026-08-12
 0023,Merge k Sorted Lists,Hard,Python 3,Linked List; Divide and Conquer; Heap (Priority Queue); Merge Sort; Tournament Sort,https://leetcode.com/problems/merge-k-sorted-lists/,2026-07-11
 0026,Remove Duplicates from Sorted Array,Easy,Python 3,Array; Two Pointers,https://leetcode.com/problems/remove-duplicates-from-sorted-array/,2025-06-24
 0029,Divide Two Integers,Medium,Python 3,Math; Bit Manipulation,https://leetcode.com/problems/divide-two-integers/,2026-07-11
@@ -17,6 +18,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0034,Find First and Last Position of Element in Sorted Array,Medium,Python 3,Array; Binary Search,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/,2025-08-25
 0035,Search Insert Position,Easy,Python 3,Array; Binary Search,https://leetcode.com/problems/search-insert-position/,2025-08-25
 0036,Valid Sudoku,Medium,Python 3,Array; Hash Table; Matrix,https://leetcode.com/problems/valid-sudoku/,2026-08-06
+0046,Permutations,Medium,Python 3,Array; Backtracking,https://leetcode.com/problems/permutations/,2026-08-11
 0048,Rotate Image,Medium,Python 3,Array; Math; Matrix,https://leetcode.com/problems/rotate-image/,2026-07-15
 0050,"Pow(x, n)",Medium,Python 3,Math; Recursion,https://leetcode.com/problems/powx-n/,2025-07-09
 0058,Length of Last Word,Easy,Python 3,String,https://leetcode.com/problems/length-of-last-word/,2026-06-23
@@ -26,6 +28,8 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0069,Sqrt(x),Easy,Python 3,Math; Binary Search; Newton's Method,https://leetcode.com/problems/sqrtx/,2026-06-11
 0070,Climbing Stairs,Easy,Python 3,Math; Dynamic Programming; Memoization,https://leetcode.com/problems/climbing-stairs/,2025-10-17
 0075,Sort Colors,Medium,Python 3,Array; Two Pointers; Sorting; Quicksort; Bubble Sort,https://leetcode.com/problems/sort-colors/,2025-07-09
+0077,Combinations,Medium,Python 3,Backtracking,https://leetcode.com/problems/combinations/,2026-08-12
+0078,Subsets,Medium,Python 3,Array; Backtracking; Bit Manipulation,https://leetcode.com/problems/subsets/,2026-08-11
 0079,Word Search,Medium,Python 3,Array; String; Backtracking; Depth-First Search; Matrix,https://leetcode.com/problems/word-search/,2026-07-12
 0083,Remove Duplicates from Sorted List,Easy,Python 3,Linked List,https://leetcode.com/problems/remove-duplicates-from-sorted-list/,2026-06-15
 0084,Largest Rectangle in Histogram,Hard,Python 3,Array; Stack; Monotonic Stack; Range Minimum/Maximum Query,https://leetcode.com/problems/largest-rectangle-in-histogram/,2026-06-23
@@ -74,6 +78,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0402,Remove K Digits,Medium,Python 3,String; Stack; Greedy; Monotonic Stack,https://leetcode.com/problems/remove-k-digits/,2025-07-09
 0434,Number of Segments in a String,Easy,Python,String,https://leetcode.com/problems/number-of-segments-in-a-string/,2025-08-04
 0448,Find All Numbers Disappeared in an Array,Easy,Python,Array; Hash Table,https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/,2025-08-04
+0451,Sort Characters By Frequency,Medium,Python 3,Hash Table; String; Sorting; Heap (Priority Queue); Bucket Sort; Counting,https://leetcode.com/problems/sort-characters-by-frequency/,2026-09-03
 0455,Assign Cookies,Easy,Python 3,Array; Two Pointers; Greedy; Sorting; Quicksort,https://leetcode.com/problems/assign-cookies/,2026-08-06
 0543,Diameter of Binary Tree,Easy,Python 3,Tree; Depth-First Search; Binary Tree; DP on Trees,https://leetcode.com/problems/diameter-of-binary-tree/,2026-07-01
 0622,Design Circular Queue,Medium,Python 3,Array; Linked List; Design; Queue,https://leetcode.com/problems/design-circular-queue/,2026-06-23
@@ -92,6 +97,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 0766,Toeplitz Matrix,Easy,Python 3,Array; Matrix,https://leetcode.com/problems/toeplitz-matrix/,2025-09-15
 0832,Flipping an Image,Easy,Python 3,Array; Two Pointers; Bit Manipulation; Matrix; Simulation,https://leetcode.com/problems/flipping-an-image/,2026-06-24
 0844,Backspace String Compare,Easy,Python 3,Two Pointers; String; Stack; Simulation,https://leetcode.com/problems/backspace-string-compare/,2026-06-24
+0860,Lemonade Change,Easy,Python 3,Array; Greedy,https://leetcode.com/problems/lemonade-change/,2026-08-06
 0876,Middle of the Linked List,Easy,Python 3,Linked List; Two Pointers,https://leetcode.com/problems/middle-of-the-linked-list/,2025-07-09
 0905,Sort Array By Parity,Easy,Python 3,Array; Two Pointers; Sorting,https://leetcode.com/problems/sort-array-by-parity/,2026-06-24
 0917,Reverse Only Letters,Easy,Python 3,Two Pointers; String,https://leetcode.com/problems/reverse-only-letters/,2026-06-24
@@ -112,6 +118,8 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 1365,How Many Numbers Are Smaller Than the Current Number,Easy,Python 3,Array; Hash Table; Sorting; Counting Sort,https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/,2026-06-10
 1464,Maximum Product of Two Elements in an Array,Easy,Python 3,Array; Sorting; Heap (Priority Queue),https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/,2026-07-06
 1480,Running Sum of 1d Array,Easy,Python 3,Array; Prefix Sum,https://leetcode.com/problems/running-sum-of-1d-array/,2026-06-04
+1486,XOR Operation in an Array,Easy,Python 3,Math; Bit Manipulation,https://leetcode.com/problems/xor-operation-in-an-array/,2026-09-01
+1518,Water Bottles,Easy,Python 3,Math; Simulation,https://leetcode.com/problems/water-bottles/,2026-08-13
 1550,Three Consecutive Odds,Easy,Python 3,Array,https://leetcode.com/problems/three-consecutive-odds/,2025-07-11
 1572,Matrix Diagonal Sum,Easy,Python 3,Array; Matrix,https://leetcode.com/problems/matrix-diagonal-sum/,2025-09-15
 1614,Maximum Nesting Depth of the Parentheses,Easy,Python 3,String; Stack; Bracket Sequences,https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/,2026-06-17
@@ -122,6 +130,7 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 2000,Reverse Prefix of Word,Easy,Python 3,Two Pointers; String; Stack,https://leetcode.com/problems/reverse-prefix-of-word/,2026-06-17
 2011,Final Value of Variable After Performing Operations,Easy,Python 3,Array; String; Simulation,https://leetcode.com/problems/final-value-of-variable-after-performing-operations/,2026-06-16
 2022,Convert 1D Array Into 2D Array,Easy,Python 3,Array; Matrix; Simulation,https://leetcode.com/problems/convert-1d-array-into-2d-array/,2025-09-17
+2108,Find First Palindromic String in the Array,Easy,Python 3,Array; Two Pointers; String,https://leetcode.com/problems/find-first-palindromic-string-in-the-array/,2026-09-01
 2119,A Number After a Double Reversal,Easy,Python 3,Math,https://leetcode.com/problems/a-number-after-a-double-reversal/,2025-06-27
 2133,Check if Every Row and Column Contains All Numbers,Easy,Python 3,Array; Hash Table; Matrix,https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/,2025-09-17
 2161,Partition Array According to Given Pivot,Medium,Python 3,Array; Two Pointers; Simulation,https://leetcode.com/problems/partition-array-according-to-given-pivot/,2026-06-16
@@ -133,8 +142,16 @@ ID,Title,Difficulty,Language,Tags,URL,Date Solved
 2481,Minimum Cuts to Divide a Circle,Easy,Python 3,Math; Geometry,https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/,2025-06-27
 2485,Find the Pivot Integer,Easy,Python 3,Math; Prefix Sum,https://leetcode.com/problems/find-the-pivot-integer/,2026-06-04
 2520,Count the Digits That Divide a Number,Easy,Python 3,Math,https://leetcode.com/problems/count-the-digits-that-divide-a-number/,2025-07-11
+2535,Difference Between Element Sum and Digit Sum of an Array,Easy,Python 3,Array; Math,https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/,2026-09-01
 2798,Number of Employees Who Met the Target,Easy,Python 3,Array,https://leetcode.com/problems/number-of-employees-who-met-the-target/,2025-07-15
+2942,Find Words Containing Character,Easy,Python 3,Array; String,https://leetcode.com/problems/find-words-containing-character/,2026-09-01
+3019,Number of Changing Keys,Easy,Python 3,String,https://leetcode.com/problems/number-of-changing-keys/,2026-09-01
+3024,Type of Triangle,Easy,Python 3,Array; Math; Sorting; Polygons,https://leetcode.com/problems/type-of-triangle/,2026-09-01
 3190,Find Minimum Operations to Make All Elements Divisible by Three,Easy,Python 3,Array; Math,https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/,2026-06-16
+3232,Find if Digit Game Can Be Won,Easy,Python 3,Array; Math,https://leetcode.com/problems/find-if-digit-game-can-be-won/,2026-09-01
+3612,Process String with Special Operations I,Medium,Python 3,String; Simulation,https://leetcode.com/problems/process-string-with-special-operations-i/,2026-09-03
 3674,Minimum Operations to Equalize Array,Easy,Python 3,Array; Bit Manipulation; Brainteaser,https://leetcode.com/problems/minimum-operations-to-equalize-array/,2026-06-29
 3867,Sum of GCD of Formed Pairs,Medium,Python 3,Array; Math; Two Pointers; Sorting; Simulation; Number Theory,https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/,2026-07-16
 3898,Find the Degree of Each Vertex,Easy,Python 3,Array; Graph Theory; Matrix,https://leetcode.com/problems/find-the-degree-of-each-vertex/,2026-07-15
+3945,Digit Frequency Score,Easy,Python 3,Hash Table; Math,https://leetcode.com/problems/digit-frequency-score/,2026-08-13
+4010,Maximize Pair Strength Using GCD,Easy,Python 3,Array; Math; Enumeration; Number Theory,https://leetcode.com/problems/maximize-pair-strength-using-gcd/,2026-09-03

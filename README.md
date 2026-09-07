@@ -2,9 +2,9 @@
 
 <div align="center">
 
-![Total](https://img.shields.io/badge/Total_Solved-139-blue?style=for-the-badge)
-![Easy](https://img.shields.io/badge/Easy-95-00b8a3?style=for-the-badge)
-![Medium](https://img.shields.io/badge/Medium-40-ffc01e?style=for-the-badge)
+![Total](https://img.shields.io/badge/Total_Solved-156-blue?style=for-the-badge)
+![Easy](https://img.shields.io/badge/Easy-106-00b8a3?style=for-the-badge)
+![Medium](https://img.shields.io/badge/Medium-46-ffc01e?style=for-the-badge)
 ![Hard](https://img.shields.io/badge/Hard-4-ff375f?style=for-the-badge)
 
 </div>
@@ -13,12 +13,12 @@
 
 | Metric | Count |
 |--------|-------|
-| **Total Solved** | 139 |
-| **Easy** | 95 |
-| **Medium** | 40 |
+| **Total Solved** | 156 |
+| **Easy** | 106 |
+| **Medium** | 46 |
 | **Hard** | 4 |
 | **Languages** | Python, Python 3 |
-| **Last Updated** | 2026-08-06 09:15 UTC |
+| **Last Updated** | 2026-09-07 08:14 UTC |
 
 ## 📁 Solutions
 
@@ -35,6 +35,7 @@
 | 0018 | [4Sum](https://leetcode.com/problems/4sum/) | [0018-4Sum](./0018-4Sum/) | Medium | Python 3 | 2026-08-06 |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | [0020-Valid-Parentheses](./0020-Valid-Parentheses/) | Easy | Python 3 | 2026-06-23 |
 | 0021 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | [0021-Merge-Two-Sorted-Lists](./0021-Merge-Two-Sorted-Lists/) | Easy | Python 3 | 2026-06-15 |
+| 0022 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | [0022-Generate-Parentheses](./0022-Generate-Parentheses/) | Medium | Python 3 | 2026-08-12 |
 | 0023 | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | [0023-Merge-k-Sorted-Lists](./0023-Merge-k-Sorted-Lists/) | Hard | Python 3 | 2026-07-11 |
 | 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [0026-Remove-Duplicates-from-Sorted-Array](./0026-Remove-Duplicates-from-Sorted-Array/) | Easy | Python 3 | 2025-06-24 |
 | 0029 | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | [0029-Divide-Two-Integers](./0029-Divide-Two-Integers/) | Medium | Python 3 | 2026-07-11 |
@@ -42,6 +43,7 @@
 | 0034 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | [0034-Find-First-and-Last-Position-of-Element-in-Sorted-Array](./0034-Find-First-and-Last-Position-of-Element-in-Sorted-Array/) | Medium | Python 3 | 2025-08-25 |
 | 0035 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | [0035-Search-Insert-Position](./0035-Search-Insert-Position/) | Easy | Python 3 | 2025-08-25 |
 | 0036 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | [0036-Valid-Sudoku](./0036-Valid-Sudoku/) | Medium | Python 3 | 2026-08-06 |
+| 0046 | [Permutations](https://leetcode.com/problems/permutations/) | [0046-Permutations](./0046-Permutations/) | Medium | Python 3 | 2026-08-11 |
 | 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | [0048-Rotate-Image](./0048-Rotate-Image/) | Medium | Python 3 | 2026-07-15 |
 | 0050 | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | [0050-Powx-n](./0050-Powx-n/) | Medium | Python 3 | 2025-07-09 |
 | 0058 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | [0058-Length-of-Last-Word](./0058-Length-of-Last-Word/) | Easy | Python 3 | 2026-06-23 |
@@ -51,6 +53,8 @@
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | [0069-Sqrtx](./0069-Sqrtx/) | Easy | Python 3 | 2026-06-11 |
 | 0070 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | [0070-Climbing-Stairs](./0070-Climbing-Stairs/) | Easy | Python 3 | 2025-10-17 |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | [0075-Sort-Colors](./0075-Sort-Colors/) | Medium | Python 3 | 2025-07-09 |
+| 0077 | [Combinations](https://leetcode.com/problems/combinations/) | [0077-Combinations](./0077-Combinations/) | Medium | Python 3 | 2026-08-12 |
+| 0078 | [Subsets](https://leetcode.com/problems/subsets/) | [0078-Subsets](./0078-Subsets/) | Medium | Python 3 | 2026-08-11 |
 | 0079 | [Word Search](https://leetcode.com/problems/word-search/) | [0079-Word-Search](./0079-Word-Search/) | Medium | Python 3 | 2026-07-12 |
 | 0083 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | [0083-Remove-Duplicates-from-Sorted-List](./0083-Remove-Duplicates-from-Sorted-List/) | Easy | Python 3 | 2026-06-15 |
 | 0084 | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) | [0084-Largest-Rectangle-in-Histogram](./0084-Largest-Rectangle-in-Histogram/) | Hard | Python 3 | 2026-06-23 |
@@ -99,6 +103,7 @@
 | 0402 | [Remove K Digits](https://leetcode.com/problems/remove-k-digits/) | [0402-Remove-K-Digits](./0402-Remove-K-Digits/) | Medium | Python 3 | 2025-07-09 |
 | 0434 | [Number of Segments in a String](https://leetcode.com/problems/number-of-segments-in-a-string/) | [0434-Number-of-Segments-in-a-String](./0434-Number-of-Segments-in-a-String/) | Easy | Python | 2025-08-04 |
 | 0448 | [Find All Numbers Disappeared in an Array](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | [0448-Find-All-Numbers-Disappeared-in-an-Array](./0448-Find-All-Numbers-Disappeared-in-an-Array/) | Easy | Python | 2025-08-04 |
+| 0451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | [0451-Sort-Characters-By-Frequency](./0451-Sort-Characters-By-Frequency/) | Medium | Python 3 | 2026-09-03 |
 | 0455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | [0455-Assign-Cookies](./0455-Assign-Cookies/) | Easy | Python 3 | 2026-08-06 |
 | 0543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | [0543-Diameter-of-Binary-Tree](./0543-Diameter-of-Binary-Tree/) | Easy | Python 3 | 2026-07-01 |
 | 0622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | [0622-Design-Circular-Queue](./0622-Design-Circular-Queue/) | Medium | Python 3 | 2026-06-23 |
@@ -117,6 +122,7 @@
 | 0766 | [Toeplitz Matrix](https://leetcode.com/problems/toeplitz-matrix/) | [0766-Toeplitz-Matrix](./0766-Toeplitz-Matrix/) | Easy | Python 3 | 2025-09-15 |
 | 0832 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image/) | [0832-Flipping-an-Image](./0832-Flipping-an-Image/) | Easy | Python 3 | 2026-06-24 |
 | 0844 | [Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/) | [0844-Backspace-String-Compare](./0844-Backspace-String-Compare/) | Easy | Python 3 | 2026-06-24 |
+| 0860 | [Lemonade Change](https://leetcode.com/problems/lemonade-change/) | [0860-Lemonade-Change](./0860-Lemonade-Change/) | Easy | Python 3 | 2026-08-06 |
 | 0876 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) | [0876-Middle-of-the-Linked-List](./0876-Middle-of-the-Linked-List/) | Easy | Python 3 | 2025-07-09 |
 | 0905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | [0905-Sort-Array-By-Parity](./0905-Sort-Array-By-Parity/) | Easy | Python 3 | 2026-06-24 |
 | 0917 | [Reverse Only Letters](https://leetcode.com/problems/reverse-only-letters/) | [0917-Reverse-Only-Letters](./0917-Reverse-Only-Letters/) | Easy | Python 3 | 2026-06-24 |
@@ -137,6 +143,8 @@
 | 1365 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/) | [1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number](./1365-How-Many-Numbers-Are-Smaller-Than-the-Current-Number/) | Easy | Python 3 | 2026-06-10 |
 | 1464 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/) | [1464-Maximum-Product-of-Two-Elements-in-an-Array](./1464-Maximum-Product-of-Two-Elements-in-an-Array/) | Easy | Python 3 | 2026-07-06 |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | [1480-Running-Sum-of-1d-Array](./1480-Running-Sum-of-1d-Array/) | Easy | Python 3 | 2026-06-04 |
+| 1486 | [XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | [1486-XOR-Operation-in-an-Array](./1486-XOR-Operation-in-an-Array/) | Easy | Python 3 | 2026-09-01 |
+| 1518 | [Water Bottles](https://leetcode.com/problems/water-bottles/) | [1518-Water-Bottles](./1518-Water-Bottles/) | Easy | Python 3 | 2026-08-13 |
 | 1550 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds/) | [1550-Three-Consecutive-Odds](./1550-Three-Consecutive-Odds/) | Easy | Python 3 | 2025-07-11 |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | [1572-Matrix-Diagonal-Sum](./1572-Matrix-Diagonal-Sum/) | Easy | Python 3 | 2025-09-15 |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | [1614-Maximum-Nesting-Depth-of-the-Parentheses](./1614-Maximum-Nesting-Depth-of-the-Parentheses/) | Easy | Python 3 | 2026-06-17 |
@@ -147,6 +155,7 @@
 | 2000 | [Reverse Prefix of Word](https://leetcode.com/problems/reverse-prefix-of-word/) | [2000-Reverse-Prefix-of-Word](./2000-Reverse-Prefix-of-Word/) | Easy | Python 3 | 2026-06-17 |
 | 2011 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/) | [2011-Final-Value-of-Variable-After-Performing-Operations](./2011-Final-Value-of-Variable-After-Performing-Operations/) | Easy | Python 3 | 2026-06-16 |
 | 2022 | [Convert 1D Array Into 2D Array](https://leetcode.com/problems/convert-1d-array-into-2d-array/) | [2022-Convert-1D-Array-Into-2D-Array](./2022-Convert-1D-Array-Into-2D-Array/) | Easy | Python 3 | 2025-09-17 |
+| 2108 | [Find First Palindromic String in the Array](https://leetcode.com/problems/find-first-palindromic-string-in-the-array/) | [2108-Find-First-Palindromic-String-in-the-Array](./2108-Find-First-Palindromic-String-in-the-Array/) | Easy | Python 3 | 2026-09-01 |
 | 2119 | [A Number After a Double Reversal](https://leetcode.com/problems/a-number-after-a-double-reversal/) | [2119-A-Number-After-a-Double-Reversal](./2119-A-Number-After-a-Double-Reversal/) | Easy | Python 3 | 2025-06-27 |
 | 2133 | [Check if Every Row and Column Contains All Numbers](https://leetcode.com/problems/check-if-every-row-and-column-contains-all-numbers/) | [2133-Check-if-Every-Row-and-Column-Contains-All-Numbers](./2133-Check-if-Every-Row-and-Column-Contains-All-Numbers/) | Easy | Python 3 | 2025-09-17 |
 | 2161 | [Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/) | [2161-Partition-Array-According-to-Given-Pivot](./2161-Partition-Array-According-to-Given-Pivot/) | Medium | Python 3 | 2026-06-16 |
@@ -158,11 +167,19 @@
 | 2481 | [Minimum Cuts to Divide a Circle](https://leetcode.com/problems/minimum-cuts-to-divide-a-circle/) | [2481-Minimum-Cuts-to-Divide-a-Circle](./2481-Minimum-Cuts-to-Divide-a-Circle/) | Easy | Python 3 | 2025-06-27 |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | [2485-Find-the-Pivot-Integer](./2485-Find-the-Pivot-Integer/) | Easy | Python 3 | 2026-06-04 |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | [2520-Count-the-Digits-That-Divide-a-Number](./2520-Count-the-Digits-That-Divide-a-Number/) | Easy | Python 3 | 2025-07-11 |
+| 2535 | [Difference Between Element Sum and Digit Sum of an Array](https://leetcode.com/problems/difference-between-element-sum-and-digit-sum-of-an-array/) | [2535-Difference-Between-Element-Sum-and-Digit-Sum-of-an-Array](./2535-Difference-Between-Element-Sum-and-Digit-Sum-of-an-Array/) | Easy | Python 3 | 2026-09-01 |
 | 2798 | [Number of Employees Who Met the Target](https://leetcode.com/problems/number-of-employees-who-met-the-target/) | [2798-Number-of-Employees-Who-Met-the-Target](./2798-Number-of-Employees-Who-Met-the-Target/) | Easy | Python 3 | 2025-07-15 |
+| 2942 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character/) | [2942-Find-Words-Containing-Character](./2942-Find-Words-Containing-Character/) | Easy | Python 3 | 2026-09-01 |
+| 3019 | [Number of Changing Keys](https://leetcode.com/problems/number-of-changing-keys/) | [3019-Number-of-Changing-Keys](./3019-Number-of-Changing-Keys/) | Easy | Python 3 | 2026-09-01 |
+| 3024 | [Type of Triangle](https://leetcode.com/problems/type-of-triangle/) | [3024-Type-of-Triangle](./3024-Type-of-Triangle/) | Easy | Python 3 | 2026-09-01 |
 | 3190 | [Find Minimum Operations to Make All Elements Divisible by Three](https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/) | [3190-Find-Minimum-Operations-to-Make-All-Elements-Divisible-by-Three](./3190-Find-Minimum-Operations-to-Make-All-Elements-Divisible-by-Three/) | Easy | Python 3 | 2026-06-16 |
+| 3232 | [Find if Digit Game Can Be Won](https://leetcode.com/problems/find-if-digit-game-can-be-won/) | [3232-Find-if-Digit-Game-Can-Be-Won](./3232-Find-if-Digit-Game-Can-Be-Won/) | Easy | Python 3 | 2026-09-01 |
+| 3612 | [Process String with Special Operations I](https://leetcode.com/problems/process-string-with-special-operations-i/) | [3612-Process-String-with-Special-Operations-I](./3612-Process-String-with-Special-Operations-I/) | Medium | Python 3 | 2026-09-03 |
 | 3674 | [Minimum Operations to Equalize Array](https://leetcode.com/problems/minimum-operations-to-equalize-array/) | [3674-Minimum-Operations-to-Equalize-Array](./3674-Minimum-Operations-to-Equalize-Array/) | Easy | Python 3 | 2026-06-29 |
 | 3867 | [Sum of GCD of Formed Pairs](https://leetcode.com/problems/sum-of-gcd-of-formed-pairs/) | [3867-Sum-of-GCD-of-Formed-Pairs](./3867-Sum-of-GCD-of-Formed-Pairs/) | Medium | Python 3 | 2026-07-16 |
 | 3898 | [Find the Degree of Each Vertex](https://leetcode.com/problems/find-the-degree-of-each-vertex/) | [3898-Find-the-Degree-of-Each-Vertex](./3898-Find-the-Degree-of-Each-Vertex/) | Easy | Python 3 | 2026-07-15 |
+| 3945 | [Digit Frequency Score](https://leetcode.com/problems/digit-frequency-score/) | [3945-Digit-Frequency-Score](./3945-Digit-Frequency-Score/) | Easy | Python 3 | 2026-08-13 |
+| 4010 | [Maximize Pair Strength Using GCD](https://leetcode.com/problems/maximize-pair-strength-using-gcd/) | [4010-Maximize-Pair-Strength-Using-GCD](./4010-Maximize-Pair-Strength-Using-GCD/) | Easy | Python 3 | 2026-09-03 |
 
 ---
 
@@ -173,4 +190,4 @@ This repository is auto-generated by **LeetCode Exporter**.
 See the [exporter README](https://github.com/) for setup instructions.
 
 ---
-*Auto-generated on 2026-08-06 09:15 UTC*
+*Auto-generated on 2026-09-07 08:14 UTC*

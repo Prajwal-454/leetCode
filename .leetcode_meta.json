@@ -832,5 +832,107 @@
     "title": "Assign Cookies",
     "timestamp": 1786007519,
     "language": "python3"
+  },
+  "generate-parentheses": {
+    "question_id": "22",
+    "title": "Generate Parentheses",
+    "timestamp": 1786524445,
+    "language": "python3"
+  },
+  "permutations": {
+    "question_id": "46",
+    "title": "Permutations",
+    "timestamp": 1786438875,
+    "language": "python3"
+  },
+  "combinations": {
+    "question_id": "77",
+    "title": "Combinations",
+    "timestamp": 1786522210,
+    "language": "python3"
+  },
+  "subsets": {
+    "question_id": "78",
+    "title": "Subsets",
+    "timestamp": 1786438458,
+    "language": "python3"
+  },
+  "sort-characters-by-frequency": {
+    "question_id": "451",
+    "title": "Sort Characters By Frequency",
+    "timestamp": 1788424130,
+    "language": "python3"
+  },
+  "lemonade-change": {
+    "question_id": "860",
+    "title": "Lemonade Change",
+    "timestamp": 1786008359,
+    "language": "python3"
+  },
+  "xor-operation-in-an-array": {
+    "question_id": "1486",
+    "title": "XOR Operation in an Array",
+    "timestamp": 1788251858,
+    "language": "python3"
+  },
+  "water-bottles": {
+    "question_id": "1518",
+    "title": "Water Bottles",
+    "timestamp": 1786612008,
+    "language": "python3"
+  },
+  "find-first-palindromic-string-in-the-array": {
+    "question_id": "2108",
+    "title": "Find First Palindromic String in the Array",
+    "timestamp": 1788250070,
+    "language": "python3"
+  },
+  "difference-between-element-sum-and-digit-sum-of-an-array": {
+    "question_id": "2535",
+    "title": "Difference Between Element Sum and Digit Sum of an Array",
+    "timestamp": 1788250752,
+    "language": "python3"
+  },
+  "find-words-containing-character": {
+    "question_id": "2942",
+    "title": "Find Words Containing Character",
+    "timestamp": 1788253734,
+    "language": "python3"
+  },
+  "number-of-changing-keys": {
+    "question_id": "3019",
+    "title": "Number of Changing Keys",
+    "timestamp": 1788253242,
+    "language": "python3"
+  },
+  "type-of-triangle": {
+    "question_id": "3024",
+    "title": "Type of Triangle",
+    "timestamp": 1788253424,
+    "language": "python3"
+  },
+  "find-if-digit-game-can-be-won": {
+    "question_id": "3232",
+    "title": "Find if Digit Game Can Be Won",
+    "timestamp": 1788254884,
+    "language": "python3"
+  },
+  "process-string-with-special-operations-i": {
+    "question_id": "3612",
+    "title": "Process String with Special Operations I",
+    "timestamp": 1788422977,
+    "language": "python3"
+  },
+  "digit-frequency-score": {
+    "question_id": "3945",
+    "title": "Digit Frequency Score",
+    "timestamp": 1786609585,
+    "language": "python3"
+  },
+  "maximize-pair-strength-using-gcd": {
+    "question_id": "4010",
+    "title": "Maximize Pair Strength Using GCD",
+    "timestamp": 1788422102,
+    "language": "python3"
   }
 }
